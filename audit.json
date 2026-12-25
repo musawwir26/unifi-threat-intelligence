@@ -1,0 +1,18 @@
+{
+  "cipher_counts": {
+    "4": 3442,
+    "6": 3,
+    "domain": 35
+  },
+  "counts": {
+    "artex-domains.txt": 35,
+    "artex-ipv4.txt": 3442,
+    "artex-ipv6.txt": 3
+  },
+  "policy": "All source-listed public IPv4/IPv6 and valid domain indicators; not a verified-malicious-only list.",
+  "sources": {
+    "cipher_csv": "https://raw.githubusercontent.com/CipherCortex/artex-iocs/main/iocs.csv",
+    "talos_txt": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt"
+  },
+  "talos_ipv4": 2546
+}
