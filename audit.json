@@ -1,12 +1,12 @@
 {
   "cipher_counts": {
-    "4": 3442,
+    "4": 3448,
     "6": 3,
     "domain": 35
   },
   "counts": {
     "artex-domains.txt": 35,
-    "artex-ipv4.txt": 3442,
+    "artex-ipv4.txt": 3448,
     "artex-ipv6.txt": 3
   },
   "policy": "All source-listed public IPv4/IPv6 and valid domain indicators; not a verified-malicious-only list.",
