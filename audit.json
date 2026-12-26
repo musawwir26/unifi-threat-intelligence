@@ -1,18 +1,76 @@
 {
-  "cipher_counts": {
-    "4": 3448,
-    "6": 3,
-    "domain": 35
-  },
   "counts": {
-    "artex-domains.txt": 35,
-    "artex-ipv4.txt": 3448,
-    "artex-ipv6.txt": 3
+    "artex-domains.txt": 1248,
+    "artex-ipv4.txt": 4375,
+    "artex-ipv6.txt": 10
   },
-  "policy": "All source-listed public IPv4/IPv6 and valid domain indicators; not a verified-malicious-only list.",
+  "deduplication": {
+    "covered_ip_or_cidr_entries_removed": 668,
+    "unique_domains": 1248,
+    "unique_raw_ip_or_cidr_entries": 5053
+  },
+  "domain_comparison": {
+    "dn_dns_domains": {
+      "missing_from_this_vs_other_two": 0,
+      "total": 1225,
+      "unique_vs_other_two": 0
+    },
+    "dn_fw_domains": {
+      "missing_from_this_vs_other_two": 0,
+      "total": 1225,
+      "unique_vs_other_two": 0
+    },
+    "dn_hosts": {
+      "missing_from_this_vs_other_two": 0,
+      "total": 1225,
+      "unique_vs_other_two": 0
+    }
+  },
+  "generated_utc": "2026-12-26T07:41:43.075285+00:00",
+  "per_source": {
+    "cipher_csv": {
+      "domains": 35,
+      "ip_entries": 3453
+    },
+    "dn_dns_domains": {
+      "domains": 1225,
+      "ip_entries": 0
+    },
+    "dn_fw_domains": {
+      "domains": 1225,
+      "ip_entries": 0
+    },
+    "dn_hosts": {
+      "domains": 1225,
+      "ip_entries": 0
+    },
+    "dn_ip": {
+      "domains": 0,
+      "ip_entries": 3947
+    },
+    "dn_urls": {
+      "domains": 1,
+      "ip_entries": 11
+    },
+    "talos_txt": {
+      "domains": 0,
+      "ip_entries": 2546
+    }
+  },
   "sources": {
     "cipher_csv": "https://raw.githubusercontent.com/CipherCortex/artex-iocs/main/iocs.csv",
+    "dn_dns_domains": "https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/dns/domains_block.txt",
+    "dn_fw_domains": "https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/firewall/domains_block.txt",
+    "dn_hosts": "https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/dns/hosts_block.txt",
+    "dn_ip": "https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/firewall/ip_block_all.txt",
+    "dn_urls": "https://raw.githubusercontent.com/Defensive-Networks/ARTEX_IOC_FEED/main/firewall/urls_block.txt",
     "talos_txt": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt"
   },
-  "talos_ipv4": 2546
+  "url_hosts": {
+    "domains": 1,
+    "domains_not_in_other_feeds": 0,
+    "ip_entries": 11,
+    "ip_entries_not_in_other_feeds": 5
+  },
+  "warning": "Broad blocking: source-listed URL hosts, shared IPs, and lower-confidence IOCs may cause false positives. Review firewall logs."
 }
