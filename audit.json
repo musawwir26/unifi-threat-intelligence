@@ -1,13 +1,13 @@
 {
   "counts": {
     "artex-domains.txt": 1251,
-    "artex-ipv4.txt": 4439,
+    "artex-ipv4.txt": 4441,
     "artex-ipv6.txt": 10
   },
   "deduplication": {
     "covered_ip_or_cidr_entries_removed": 668,
     "unique_domains": 1251,
-    "unique_raw_ip_or_cidr_entries": 5117
+    "unique_raw_ip_or_cidr_entries": 5119
   },
   "domain_comparison": {
     "dn_dns_domains": {
@@ -26,11 +26,11 @@
       "unique_vs_other_two": 0
     }
   },
-  "generated_utc": "2026-12-29T07:12:48.532775+00:00",
+  "generated_utc": "2026-12-29T20:00:02.310474+00:00",
   "per_source": {
     "cipher_csv": {
       "domains": 38,
-      "ip_entries": 3519
+      "ip_entries": 3521
     },
     "dn_dns_domains": {
       "domains": 1225,
